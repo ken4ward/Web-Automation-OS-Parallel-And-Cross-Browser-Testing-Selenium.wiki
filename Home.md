@@ -1,30 +1,30 @@
 Welcome to the Web-Automation-OS-Parallel-And-Cross-Browser-Testing-Selenium wiki!
 
 SETUP TEST AUTOMATION FRAMEWORK ON A SYSTEM
-Prerequisites	2
-Background	2
-Visual studio 2015	2
-Java JDK 1.8	2
-Selenium standalone server	2
-Selenium C# binary	2
-Chrome driver, Firefox driver, Edge driver	2
-Installations	2
-Java SDK	2
-Visual Studio 2015	2
-Setup	2
-Download the zip file	2
-Running the test	2
-How to run the test framework	2
-Download the zip file	2
-Make sure java is installed on the system	2
-Make sure JAVA_HOME java path is set in the system’s environment variables	2
-Make sure visual studio 2015 is installed on the system.	2
+* 1. Prerequisites	2
+* 1. Background	2
+* 1. Visual studio 2015	2
+* 1. Java JDK 1.8	2
+* 1. Selenium standalone server	2
+* 1. Selenium C# binary	2
+* 1. Chrome driver, Firefox driver, Edge driver	2
+* 1. Installations	2
+* 1. Java SDK	2
+* 1. Visual Studio 2015	2
+* 1. Setup	2
+* 1. Download the zip file	2
+* 1. Running the test	2
+* 1. How to run the test framework	2
+* 1. Download the zip file	2
+* 1. Make sure java is installed on the system	2
+* 1. Make sure JAVA_HOME java path is set in the system’s environment variables	2
+* 1. Make sure visual studio 2015 is installed on the system.	2
 
-Features
-Multi-platform testing
-Positive and negative testing
-Cross browser testing
-Parallel testing
+* 1. Features
+* 1. Multi-platform testing
+* 1. Positive and negative testing
+* 1. Cross browser testing
+* 1. Parallel testing
 
 Prerequisites 
 Background
